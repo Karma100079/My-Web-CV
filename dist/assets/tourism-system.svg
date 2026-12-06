@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Tourism management system concept illustration</title>
+  <desc id="desc">Landscape contour lines, a journey route, and linked booking record cards illustrate a tourism management concept. This is not a product screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#24212b"/><stop offset="1" stop-color="#0b1012"/></linearGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2b2933"/><stop offset="1" stop-color="#1b1b24"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#c7b5e7" stop-opacity=".13"/><stop offset="1" stop-color="#c7b5e7" stop-opacity="0"/></radialGradient>
+    <clipPath id="map"><rect x="74" y="154" width="622" height="515" rx="24"/></clipPath>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="439" cy="417" rx="495" ry="396" fill="url(#light)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="75" fill="#f2f4ec" font-size="21" letter-spacing="3">TOURISM / CONNECTED JOURNEYS</text>
+    <text x="1140" y="74" fill="#b1a8c0" font-size="17" text-anchor="end" letter-spacing="2">FABRIC · REACT · GO</text>
+    <path d="M60 100H1140" stroke="#d1bfe9" stroke-opacity=".16"/>
+    <rect x="74" y="154" width="622" height="515" rx="24" fill="#1b1d24" stroke="#d1bfe9" stroke-opacity=".17"/>
+    <g clip-path="url(#map)" fill="none" stroke="#c2b2d8" stroke-width="1.4" stroke-opacity=".16">
+      <path d="M-30 184C94 80 158 138 220 195S296 291 369 244 423 118 520 149 590 267 680 217 760 191 802 224"/>
+      <path d="M-30 219C98 113 147 173 207 230S290 327 373 276 437 153 524 181 598 301 685 252 764 226 806 259"/>
+      <path d="M-30 254C105 146 136 208 194 265S284 363 377 308 451 188 528 213 606 335 690 287 768 261 810 294"/>
+      <path d="M-30 289C112 179 125 243 181 300S278 399 381 340 465 223 532 245 614 369 695 322 772 296 814 329"/>
+      <path d="M-30 324C119 212 114 278 168 335S272 435 385 372 479 258 536 277 622 403 700 357 776 331 818 364"/>
+      <path d="M-30 359C126 245 103 313 155 370S266 471 389 404 493 293 540 309 630 437 705 392 780 366 822 399"/>
+      <path d="M-30 394C133 278 92 348 142 405S260 507 393 436 507 328 544 341 638 471 710 427 784 401 826 434"/>
+      <path d="M-30 429C140 311 81 383 129 440S254 543 397 468 521 363 548 373 646 505 715 462 788 436 830 469"/>
+      <path d="M-30 464C147 344 70 418 116 475S248 579 401 500 535 398 552 405 654 539 720 497 792 471 834 504"/>
+      <path d="M-30 499C154 377 59 453 103 510S242 615 405 532 549 433 556 437 662 573 725 532 796 506 838 539"/>
+      <path d="M-30 534C161 410 48 488 90 545S236 651 409 564 563 468 560 469 670 607 730 567 800 541 842 574"/>
+      <path d="M-30 569C168 443 37 523 77 580S230 687 413 596 577 503 564 501 678 641 735 602 804 576 846 609"/>
+      <path d="M-30 604C175 476 26 558 64 615S224 723 417 628 591 538 568 533 686 675 740 637 808 611 850 644"/>
+    </g>
+    <g>
+      <text x="110" y="205" fill="#cfc5dc" font-size="18" letter-spacing="2">JOURNEY OVERVIEW</text>
+      <path d="M190 539C199 469 333 513 347 423S462 374 485 304 550 275 582 289" fill="none" stroke="#d1bfe9" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#1b1d24" stroke="#d1bfe9" stroke-width="3"><circle cx="190" cy="539" r="8"/><circle cx="347" cy="423" r="8"/><circle cx="485" cy="304" r="8"/></g>
+      <circle cx="582" cy="289" r="20" fill="#d1bfe9" fill-opacity=".12"/>
+      <circle cx="582" cy="289" r="7" fill="#d1bfe9"/>
+      <rect x="126" y="570" width="177" height="48" rx="12" fill="#292732" stroke="#d1bfe9" stroke-opacity=".27"/>
+      <text x="214" y="600" fill="#e2d9ed" font-size="19" text-anchor="middle">Plan the journey</text>
+    </g>
+    <g>
+      <path d="M582 289H716Q735 289 735 308V344H776" fill="none" stroke="#d1bfe9" stroke-opacity=".5" stroke-width="2" stroke-dasharray="5 7"/>
+      <rect x="762" y="192" width="361" height="433" rx="23" fill="url(#panel)" stroke="#d1bfe9" stroke-opacity=".35"/>
+      <text x="795" y="244" fill="#f2f4ec" font-size="28">Every detail, connected.</text>
+      <text x="795" y="278" fill="#b4a8c2" font-size="18">From a journey to its record.</text>
+      <path d="M816 352V542" stroke="#d1bfe9" stroke-opacity=".3" stroke-width="2"/>
+      <g>
+        <rect x="795" y="324" width="294" height="70" rx="14" fill="#d1bfe9" fill-opacity=".06" stroke="#d1bfe9" stroke-opacity=".19"/>
+        <rect x="806" y="348" width="20" height="20" rx="5" fill="#d1bfe9"/>
+        <text x="847" y="366" fill="#e6dfed" font-size="21">Itinerary</text>
+        <rect x="795" y="420" width="294" height="70" rx="14" fill="#d1bfe9" fill-opacity=".04" stroke="#d1bfe9" stroke-opacity=".19"/>
+        <rect x="806" y="444" width="20" height="20" rx="5" fill="#a997c2"/>
+        <text x="847" y="462" fill="#e6dfed" font-size="21">Booking</text>
+        <rect x="795" y="516" width="294" height="70" rx="14" fill="#d1bfe9" fill-opacity=".04" stroke="#d1bfe9" stroke-opacity=".19"/>
+        <rect x="806" y="540" width="20" height="20" rx="5" fill="#827592"/>
+        <text x="847" y="558" fill="#e6dfed" font-size="21">Ledger record</text>
+      </g>
+    </g>
+    <text x="60" y="754" fill="#a599b1" font-size="17" letter-spacing="1">CONCEPT ILLUSTRATION</text>
+    <text x="1140" y="754" fill="#a599b1" font-size="17" text-anchor="end" letter-spacing="1">BUILT AROUND REAL WORKFLOWS</text>
+  </g>
+</svg>
